@@ -4,8 +4,8 @@ title: "Preregistered Gaia DR4 reliability test of faint TESS FFI periodic signa
 authors:
   - family-names: Meads
     given-names: Josh
-version: "1.1.1"
-date-released: "2026-11-12"
+version: "1.1.2"
+date-released: "2026-12-03"
 license: MIT
 keywords: [TESS, Gaia DR4, variable stars, eclipsing binaries, preregistration, reliability]
 abstract: >-
